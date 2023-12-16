@@ -12,3 +12,4 @@
 - ## [关于二维码签到](https://github.com/worksoup/cxsign/wiki/%E5%85%B3%E4%BA%8E%E4%BD%BF%E7%94%A8#%E5%85%B3%E4%BA%8E%E4%BA%8C%E7%BB%B4%E7%A0%81%E7%AD%BE%E5%88%B0)
 - ## [关于签到失败](https://github.com/worksoup/cxsign/wiki/%E5%85%B3%E4%BA%8E%E4%BD%BF%E7%94%A8#%E5%85%B3%E4%BA%8E%E7%AD%BE%E5%88%B0%E5%A4%B1%E8%B4%A5)
     + ### ["validate"](https://github.com/worksoup/cxsign/wiki/%E5%85%B3%E4%BA%8E%E4%BD%BF%E7%94%A8#validate)
+    + ### ["所有位置均不可用"](https://github.com/worksoup/cxsign/wiki/%E5%85%B3%E4%BA%8E%E4%BD%BF%E7%94%A8#%E6%89%80%E6%9C%89%E4%BD%8D%E7%BD%AE%E5%9D%87%E4%B8%8D%E5%8F%AF%E7%94%A8)
