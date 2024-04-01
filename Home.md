@@ -17,25 +17,51 @@
 ```
 进行签到。
 
-Usage: cxsign [OPTIONS] [ACTIVITY] [COMMAND]
+关于签到行为：
+
+普通签到不需要指定任何选项。
+拍照签到可指定 `-p, --pic` 选项，提供照片位置。如不提供则从云盘上获取图片。
+二维码签到可指定 `-p, --pic` 选项，提供照片位置。如不提供则从屏幕上截取。
+位置签到可指定 `-l, --location` 选项。如不提供则根据教师设置的签到范围或数据库中获取。
+手势或签到码签到须指定 `-s, --signcode` 选项，提供签到码。
+
+
+Usage: devsign [OPTIONS] [ACTIVE_ID] [COMMAND]
 
 Commands:
-  account          账号相关操作（列出、添加、删除）。默认列出所有账号。
+  account          账号相关操作（列出、添加、删除）。 默认列出所有账号。
   course           列出所有课程。
   list             列出有效签到。
-  pos              位置相关操作（列出、添加、删除）。默认列出所有位置。
+  location         位置相关操作（列出、添加、删除）。 默认列出所有位置。
   where-is-config  显示配置文件夹位置。
   help             Print this message or the help of the given subcommand(s)
 
 Arguments:
-  [ACTIVITY]  签到 ID. 默认以最近起对所有有效签到顺序进行签到，且缺少参数时会跳过并继续。
+  [ACTIVE_ID]
+          签到 ID. 默认以最近起对所有有效签到顺序进行签到，且缺少参数时会跳过并继续。
 
 Options:
-  -a, --account <ACCOUNT>    签到账号。默认以一定顺序对所有用户进行签到。
-  -l, --location <LOCATION>  位置 ID. 位置签到或二维码位置签到时需要提供。也可以通过 `--pos` 选项直接指定位置，此时本选项将失效。默认按照先课程位置后全局位置的顺序依次尝试。
-      --pos <POS>            通过地址名称、经纬度与海拔直接指定位置。位置签到或二维码位置签到时需要提供。格式为：`addr,lon,lat,alt`
-  -p, --pic <PIC>            本地图片路径。拍照签到或二维码时需要提供， 如果是文件，则直接使用该文件作为拍照签到图片或二维码图片文件。如果是目录，则会选择在该目录下修改日期最新的图片作为拍照签到图片或二维码图片。
-  -s, --signcode <SIGNCODE>  签到码。签到码签到时需要提供。
-  -h, --help                 Print help
-  -V, --version              Print version
+  -a, --accounts <ACCOUNTS>
+          签到账号，格式为以半角逗号隔开的字符串。 默认以一定顺序对所有用户进行签到。
+
+  -l, --location <LOCATION>
+          指定位置。 教师未指定位置的位置签到或需要位置的二维码签到需要提供。 格式为：`地址,经度,纬度,海拔`, 不满足格式的字符串将被视为别名。 如果该别名不存在，则视为位置 ID. 其余情况将按照先课程位置后全局位置的顺序依次尝试。
+
+  -i, --image <IMAGE>
+          本地图片路径。 拍照签到需要提供，二维码签到可选提供。 如果是文件，则直接使用该文件作为拍照签到图片或二维码图片文件。 如果是目录，则会选择在该目录下修改日期最新的图片作为拍照签到图片或二维码图片。
+
+      --precisely
+          精确地截取二维码。 如果二维码识别过慢可以尝试添加添加此选项。
+
+  -s, --signcode <SIGNCODE>
+          签到码。 签到码签到时需要提供。
+
+  -n, --no-random-shift
+          禁用位置随机偏移。
+
+  -h, --help
+          Print help (see a summary with '-h')
+
+  -V, --version
+          Print version
 ```
