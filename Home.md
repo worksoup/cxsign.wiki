@@ -3,10 +3,10 @@
 
 所以如有问题请参考程序自带的帮助信息和源码。
 
-# [关于使用](https://github.com/worksoup/cxsign/wiki/%E5%85%B3%E4%BA%8E%E4%BD%BF%E7%94%A8)
+# [关于使用](./%E5%85%B3%E4%BA%8E%E4%BD%BF%E7%94%A8)
 使用上的建议。可以从此处开始。
 
-# [关于命令](https://github.com/worksoup/cxsign/wiki/%E5%85%B3%E4%BA%8E%E5%91%BD%E4%BB%A4)
+# [关于命令](./%E5%85%B3%E4%BA%8E%E5%91%BD%E4%BB%A4)
 详述各个命令的含义。
 
 # 关于帮助信息
