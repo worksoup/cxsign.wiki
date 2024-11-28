@@ -1,5 +1,5 @@
 # 注意
-本 wiki 总是保持与最新提交同步更新。有时可能会有遗漏以至于本 wiki 事实上不适用于任何一次提交。
+本 wiki 随缘更新。并可能有遗漏以至于本 wiki 事实上不适用于任何一次提交。
 
 所以如有问题请参考程序自带的帮助信息和源码。
 
@@ -36,6 +36,7 @@ Commands:
   location         位置相关操作（添加、删除、批量删除、导入、导出）。
   locations        列出所有位置。
   where-is-config  显示配置文件夹位置。
+  completions      生成命令补全文件。
   help             Print this message or the help of the given subcommand(s)
 
 Arguments:
