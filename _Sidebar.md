@@ -10,7 +10,7 @@
 # [关于使用](./%E5%85%B3%E4%BA%8E%E4%BD%BF%E7%94%A8)
 - ## [从 Actions 中下载](./使用：从-Actions-中下载)
 - ## [如何编译](./使用：如何编译)
-- ## [拾取坐标系统](https://api.map.baidu.com/lbsapi/getpoint/index.html)
+- ## [拾取坐标系统（外部网站）](https://api.map.baidu.com/lbsapi/getpoint/index.html)
 - ## [关于二维码签到](./%E5%85%B3%E4%BA%8E%E4%BD%BF%E7%94%A8#%E5%85%B3%E4%BA%8E%E4%BA%8C%E7%BB%B4%E7%A0%81%E7%AD%BE%E5%88%B0)
 - ## [关于签到失败](./%E5%85%B3%E4%BA%8E%E4%BD%BF%E7%94%A8#%E5%85%B3%E4%BA%8E%E7%AD%BE%E5%88%B0%E5%A4%B1%E8%B4%A5)
     + ### ["validate"](./%E5%85%B3%E4%BA%8E%E4%BD%BF%E7%94%A8#validate)
