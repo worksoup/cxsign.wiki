@@ -8,7 +8,7 @@
 - ## [其他](./%E5%91%BD%E4%BB%A4%EF%BC%9A%E5%85%B6%E4%BB%96)
 
 # [关于使用](./%E5%85%B3%E4%BA%8E%E4%BD%BF%E7%94%A8)
-- ## [从 Actions 中下载](./%E4%BB%8E-Actions-%E4%B8%AD%E4%B8%8B%E8%BD%BD)
+- ## [从 Actions 中下载](./使用：%E4%BB%8E-Actions-%E4%B8%AD%E4%B8%8B%E8%BD%BD)
 - ## [如何编译](./使用：如何编译)
 - ## [拾取坐标系统](https://api.map.baidu.com/lbsapi/getpoint/index.html)
 - ## [关于二维码签到](./%E5%85%B3%E4%BA%8E%E4%BD%BF%E7%94%A8#%E5%85%B3%E4%BA%8E%E4%BA%8C%E7%BB%B4%E7%A0%81%E7%AD%BE%E5%88%B0)
